@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  background-image: url(/images/18196.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.clock {
+  background-color: rgb(231, 230, 210);
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  border: 8px solid black;
+  position: relative;
+  margin: 200px auto 0;
+}
+
+span {
+  position: absolute;
+  display: inline-block;
+  font-size: 35px;
+  font-weight: 700;
+}
+
+.num12 {
+  left: 45%;
+}
+
+.num1 {
+  left: 70%;
+  top: 18px;
+}
+
+.num2 {
+  left: 85%;
+  top: 60px;
+}
+
+.num3 {
+  left: 93%;
+  top: 125px;
+}
+
+.num4 {
+  left: 87%;
+  top: 190px;
+}
+
+.num5 {
+  left: 73%;
+  top: 240px;
+}
+
+.num6{
+    left: 48%;
+    top: 260px;
+}
+
+.num7{
+    left: 26%;
+    top: 245px;
+}
+
+.num8{
+    left: 9%;
+    top: 195px;
+}
+
+.num9{
+    left: 2%;
+    top: 130px;
+}
+
+.num10{
+    left: 20px;
+    top: 65px;
+}
+
+.num11{
+    left: 60px;
+    top: 17px;
+}
+
+.dot{
+  position: absolute;
+  background-color: black;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  left: 146px;
+  top: 140px;
+}
+
+.hour{
+  position: absolute;
+  width: 3px;
+  height: 70px;
+  background-color: black;
+  left: 149.7px;
+  top: 75px;
+  transform-origin: bottom;
+  border-top-left-radius: 50%;
+  border-top-right-radius: 50%;
+}
+
+.minute{
+  position: absolute;
+  width: 3px;
+  height: 100px;
+  background-color: black;
+  left: 149.7px;
+  top: 48px;
+  transform-origin: bottom;
+  border-top-left-radius: 50%;
+  border-top-right-radius: 50%;
+}
+
+.second{
+  position: absolute;
+  width: 3px;
+  height: 110px;
+  background-color: red;
+  left: 149.7px;
+  top: 34px;
+  border-top-left-radius: 50%;
+  border-top-right-radius: 50%;
+  transform-origin: bottom;
+}
